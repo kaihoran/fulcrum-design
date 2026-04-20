@@ -1,0 +1,44 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px;display:flex;gap:22px;align-items:stretch}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:10px}
+  .text{flex:1;display:flex;flex-direction:column}
+  h3{font-family:var(--font-serif);font-size:24px;line-height:1.2;margin:0;color:var(--ink)}
+  h3 em{color:var(--accent);font-style:italic}
+  p{margin:8px 0 0;font-size:13px;color:var(--ink-2);line-height:1.55}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+  .chip{font-size:11px;padding:4px 10px;border-radius:9999px;background:var(--surface-sunken);color:var(--ink-2);border:1px solid var(--line)}
+  .chip.no{background:transparent;color:var(--ink-3);text-decoration:line-through}
+  .preview{width:250px;flex:none;padding:16px;background:var(--surface-raised);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow-2);display:flex;flex-direction:column;gap:10px}
+  .q{font-family:var(--font-serif);font-size:18px;line-height:1.3;color:var(--ink)}
+  .q em{color:var(--accent);font-style:italic}
+  .aside{font-family:var(--font-serif);font-style:italic;font-size:13px;color:var(--ink-3);line-height:1.4}
+  .sub{font-size:11px;color:var(--ink-3);font-family:var(--font-mono);margin-top:auto}
+  .hr{height:1px;background:var(--line);margin:2px 0}
+</style></head><body>
+<div class="card">
+  <div class="text">
+    <div class="tag">Voice &amp; tone</div>
+    <h3>Your <em>favorite professor,</em> with dry wit.</h3>
+    <p>Calm, sentence case, second-person. Knows the material cold. A quiet joke lands now and then — never at the cost of clarity. The app earns trust by being useful first, charming second.</p>
+    <div class="chips">
+      <span class="chip">sentence case</span>
+      <span class="chip">clarity first</span>
+      <span class="chip">dry, never loud</span>
+      <span class="chip">second-person</span>
+      <span class="chip">present tense</span>
+      <span class="chip no">hype</span>
+      <span class="chip no">exclamations!!!</span>
+      <span class="chip no">emoji 🎉</span>
+    </div>
+  </div>
+  <div class="preview">
+    <div class="q"><em>Good morning.</em><br>Three things today,<br>none of them urgent.</div>
+    <div class="hr"></div>
+    <div class="aside">"Coffee first. We'll wait."</div>
+    <div class="sub">Home · greeting + aside</div>
+  </div>
+</div>
+</body></html>

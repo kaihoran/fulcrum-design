@@ -1,0 +1,26 @@
+{
+  "name": "@fulcrum-studio/design",
+  "version": "1.0.0",
+  "description": "Fulcrum Studio Design System — tokens, fonts, mesh gradients, and UI kits",
+  "author": "Kai Horan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kai-horan/fulcrum-design.git"
+  },
+  "keywords": [
+    "design-system",
+    "fulcrum",
+    "tokens",
+    "oklch",
+    "mesh-gradients"
+  ],
+  "files": [
+    "colors_and_type.css",
+    "fonts/",
+    "preview/",
+    "ui_kits/",
+    "SKILL.md",
+    "README.md"
+  ]
+}

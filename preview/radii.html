@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:14px}
+  .grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+  .cell{display:flex;flex-direction:column;align-items:center;gap:8px}
+  .box{width:64px;height:64px;background:var(--surface-raised);border:1px solid var(--line-strong)}
+  .name{font-family:var(--font-mono);font-size:10px;color:var(--ink-3)}
+  .val{font-size:11px;color:var(--ink-2)}
+</style></head><body>
+<div class="card">
+  <div class="tag">Radii</div>
+  <div class="grid">
+    <div class="cell"><div class="box" style="border-radius:8px"></div><div class="name">--r-sm</div><div class="val">8</div></div>
+    <div class="cell"><div class="box" style="border-radius:14px"></div><div class="name">--r-md</div><div class="val">14</div></div>
+    <div class="cell"><div class="box" style="border-radius:20px"></div><div class="name">--r-lg</div><div class="val">20</div></div>
+    <div class="cell"><div class="box" style="border-radius:28px"></div><div class="name">--r-xl</div><div class="val">28</div></div>
+    <div class="cell"><div class="box" style="border-radius:40px"></div><div class="name">--r-2xl</div><div class="val">40</div></div>
+    <div class="cell"><div class="box" style="border-radius:9999px"></div><div class="name">--r-full</div><div class="val">pill</div></div>
+  </div>
+</div></body></html>

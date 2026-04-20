@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px}
+  .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+  .chip{border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);background:var(--surface-raised)}
+  .sw{height:56px;border-radius:10px}
+  .name{font-size:13px;color:var(--ink);font-weight:500}
+  .val{font-family:var(--font-mono);font-size:11px;color:var(--ink-3)}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3);margin-bottom:12px}
+</style></head><body>
+<div class="card">
+  <div class="tag">Semantic accents</div>
+  <div class="grid">
+    <div class="chip"><div class="sw" style="background:var(--accent)"></div><div class="name">--accent</div><div class="val">lavender</div></div>
+    <div class="chip"><div class="sw" style="background:var(--success)"></div><div class="name">--success</div><div class="val">muted green</div></div>
+    <div class="chip"><div class="sw" style="background:var(--danger)"></div><div class="name">--danger</div><div class="val">soft coral</div></div>
+    <div class="chip"><div class="sw" style="background:var(--gold)"></div><div class="name">--gold</div><div class="val">pro / paid</div></div>
+    <div class="chip"><div class="sw" style="background:var(--accent-soft)"></div><div class="name">--accent-soft</div><div class="val">bg wash</div></div>
+    <div class="chip"><div class="sw" style="background:var(--success-soft)"></div><div class="name">--success-soft</div><div class="val">bg wash</div></div>
+    <div class="chip"><div class="sw" style="background:var(--danger-soft)"></div><div class="name">--danger-soft</div><div class="val">bg wash</div></div>
+    <div class="chip"><div class="sw" style="background:var(--gold-soft)"></div><div class="name">--gold-soft</div><div class="val">bg wash</div></div>
+  </div>
+</div></body></html>

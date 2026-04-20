@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3);grid-column:1/-1;margin-bottom:-4px}
+  .row{display:flex;gap:14px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--surface-raised)}
+  .swatch{width:56px;height:56px;border-radius:14px;position:relative;overflow:hidden;flex:none}
+  .swatch::before{content:'';position:absolute;inset:-10%;filter:blur(18px) saturate(1.15)}
+  .meta{display:flex;flex-direction:column;gap:2px}
+  .name{font-size:13px;color:var(--ink);font-weight:500}
+  .desc{font-size:12px;color:var(--ink-3)}
+  .a::before{background:var(--mesh-aurora)}
+  .d::before{background:var(--mesh-dawn)}
+  .m::before{background:var(--mesh-meadow)}
+  .ease{height:3px;border-radius:2px;background:linear-gradient(90deg,var(--accent-soft),var(--accent));width:100%}
+  .bar{display:flex;align-items:center;gap:10px;padding:14px;border:1px solid var(--line);border-radius:18px;background:var(--surface-raised)}
+  .bar .label{font-size:12px;color:var(--ink-2);min-width:90px}
+  .bar .val{font-family:var(--font-mono);font-size:11px;color:var(--ink-3);margin-left:auto}
+</style></head><body>
+<div class="card">
+  <div class="tag">Motion · slow, soft, optional</div>
+  <div class="row"><div class="swatch a"></div><div class="meta"><div class="name">Mesh drift</div><div class="desc">20s · ease-in-out · the only ambient motion</div></div></div>
+  <div class="row"><div class="swatch d"></div><div class="meta"><div class="name">Screen entrance</div><div class="desc">420ms · fade + 8px up · no scale</div></div></div>
+  <div class="bar"><div class="label">Tap</div><div class="ease"></div><div class="val">180ms · 0.97</div></div>
+  <div class="bar"><div class="label">Hover</div><div class="ease"></div><div class="val">280ms · lift</div></div>
+  <div class="bar" style="grid-column:1/-1"><div class="label">Easing</div><div class="ease"></div><div class="val">cubic-bezier(0.22, 1, 0.36, 1)</div></div>
+</div></body></html>

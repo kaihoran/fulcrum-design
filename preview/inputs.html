@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px;display:flex;flex-direction:column;gap:14px}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3)}
+  .field{display:flex;align-items:center;gap:10px;padding:14px 18px;background:var(--surface-raised);border-radius:9999px;border:1px solid var(--line);box-shadow:var(--shadow-1)}
+  .field input{flex:1;border:none;outline:none;background:transparent;font-family:var(--font-sans);font-size:15px;color:var(--ink)}
+  .field input::placeholder{color:var(--ink-3)}
+  .mic{width:28px;height:28px;border-radius:50%;position:relative;overflow:hidden;flex:none}
+  .mic::before{content:'';position:absolute;inset:-10%;background:var(--mesh-aurora);filter:blur(6px)}
+  .clip{color:var(--ink-3);width:20px;height:20px}
+  .send{width:32px;height:32px;border-radius:50%;background:var(--ink);display:inline-flex;align-items:center;justify-content:center;color:var(--ink-inverse);flex:none}
+  .send svg{width:14px;height:14px}
+  .row{display:flex;gap:10px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:9999px;background:var(--surface-raised);border:1px solid var(--line);font-size:13px;color:var(--ink)}
+  .chip .ico{width:26px;height:26px;border-radius:9999px;background:var(--surface-sunken);display:inline-flex;align-items:center;justify-content:center;color:var(--ink-2)}
+  .chip .ico svg{width:14px;height:14px}
+</style></head><body>
+<div class="card">
+  <div class="tag">Inputs · composer</div>
+  <div class="field">
+    <div class="mic"></div>
+    <input placeholder="Tap on AI to start speaking…">
+    <svg class="clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M21 12l-9 9a5.66 5.66 0 0 1-8-8l9-9a4 4 0 0 1 6 6l-9 9a2 2 0 0 1-3-3l8-8"/></svg>
+  </div>
+  <div class="field">
+    <input placeholder="Write down instead…" value="">
+    <div class="send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+  </div>
+  <div class="row">
+    <div class="chip"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>Read me a book</div>
+    <div class="chip"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M9 2l6 6-7 7-6-6z"/><path d="M13 13l7 7-6 1-1-6z"/></svg></div>Personal therapy</div>
+  </div>
+</div></body></html>

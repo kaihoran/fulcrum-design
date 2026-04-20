@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3);width:100%;margin-bottom:2px}
+  .badge{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:9999px;font-size:12px;font-weight:500}
+  .success{background:var(--success-soft);color:oklch(40% .1 155)}
+  .danger{background:var(--danger-soft);color:oklch(42% .12 25)}
+  .gold{background:var(--gold-soft);color:oklch(45% .1 85)}
+  .neutral{background:var(--surface-sunken);color:var(--ink-2);border:1px solid var(--line)}
+  .accent{background:var(--accent-soft);color:var(--accent)}
+  .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+  .check{width:14px;height:14px}
+</style></head><body>
+<div class="card">
+  <div class="tag">Badges &amp; status</div>
+  <div class="badge success"><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12l5 5L20 7"/></svg>Perfect! Scan now</div>
+  <div class="badge gold">Get Pro 15%</div>
+  <div class="badge accent">New</div>
+  <div class="badge neutral"><span class="dot"></span>Just now</div>
+  <div class="badge danger">Overdue</div>
+  <div class="badge neutral">Draft</div>
+</div></body></html>

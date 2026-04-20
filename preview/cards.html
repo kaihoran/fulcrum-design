@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<style>
+  html,body{margin:0;background:var(--surface)}
+  .card{width:700px;box-sizing:border-box;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .tag{font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-3);grid-column:1/-1;margin-bottom:-4px}
+  .c{background:var(--surface-raised);border:1px solid var(--line);border-radius:28px;padding:20px;box-shadow:var(--shadow-2);display:flex;flex-direction:column;gap:10px;min-height:140px}
+  .c .name{font-size:14px;color:var(--ink);font-weight:500}
+  .c .meta{font-size:12px;color:var(--ink-3)}
+  .mesh{height:64px;border-radius:14px;position:relative;overflow:hidden}
+  .mesh::before{content:'';position:absolute;inset:-10%;filter:blur(20px) saturate(1.15)}
+  .aurora::before{background:var(--mesh-aurora)}
+  .meadow::before{background:var(--mesh-meadow)}
+  .row{display:flex;justify-content:space-between;align-items:center}
+  .pill{font-size:11px;padding:4px 10px;border-radius:9999px;background:var(--success-soft);color:var(--success);font-weight:500}
+</style></head><body>
+<div class="card">
+  <div class="tag">Cards</div>
+  <div class="c">
+    <div class="mesh aurora"></div>
+    <div class="name">Your daily mix</div>
+    <div class="meta">A gentle read, a short meditation, one thing to do today.</div>
+    <div class="row"><span class="meta">5 min · now</span><span class="pill">ready</span></div>
+  </div>
+  <div class="c">
+    <div class="mesh meadow"></div>
+    <div class="name">Meal scan</div>
+    <div class="meta">Capture the full meal. I'll estimate the rest.</div>
+    <div class="row"><span class="meta">Just now</span><span class="pill">✓ scanned</span></div>
+  </div>
+</div></body></html>

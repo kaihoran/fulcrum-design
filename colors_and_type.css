@@ -1,0 +1,256 @@
+/* =========================================================
+   Fulcrum Studio — Design tokens
+   Import first; everything else builds on these vars.
+   ========================================================= */
+
+/* Brand font files (uploaded). No Google Fonts fallback needed. */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/InstrumentSerif-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/InstrumentSerif-Italic.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('fonts/InterTight-VariableFont_wght.ttf') format('truetype-variations');
+}
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('fonts/InterTight-Italic-VariableFont_wght.ttf') format('truetype-variations');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url('fonts/JetBrainsMono-VariableFont_wght.ttf') format('truetype-variations');
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: italic;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url('fonts/JetBrainsMono-Italic-VariableFont_wght.ttf') format('truetype-variations');
+}
+
+:root {
+  /* --------- Surfaces & ink --------- */
+  --surface:          oklch(98.2% 0.006 300);
+  --surface-raised:   oklch(99.5% 0.003 300);
+  --surface-sunken:   oklch(96% 0.008 300);
+  --surface-inverse:  oklch(18% 0.02 285);
+
+  --ink:              oklch(18% 0.02 285);
+  --ink-2:            oklch(42% 0.02 285);
+  --ink-3:            oklch(65% 0.015 285);
+  --ink-inverse:      oklch(98% 0.006 300);
+
+  --line:             oklch(90% 0.008 300);
+  --line-strong:      oklch(82% 0.012 300);
+
+  /* --------- Accents --------- */
+  --accent:           oklch(62% 0.12 295);   /* dusty lavender — the serif color */
+  --accent-soft:      oklch(92% 0.04 295);
+
+  /* --------- Status --------- */
+  --success:          oklch(72% 0.14 155);
+  --success-soft:     oklch(94% 0.05 155);
+  --danger:           oklch(70% 0.16 25);
+  --danger-soft:      oklch(94% 0.05 25);
+  --gold:             oklch(82% 0.13 85);
+  --gold-soft:        oklch(95% 0.06 85);
+
+  /* --------- Mesh palette --------- */
+  --mesh-magenta:     oklch(70% 0.22 350);
+  --mesh-cyan:        oklch(82% 0.11 220);
+  --mesh-violet:      oklch(70% 0.14 290);
+  --mesh-peach:       oklch(88% 0.08 50);
+  --mesh-mint:        oklch(88% 0.09 160);
+  --mesh-pink:        oklch(88% 0.07 350);
+
+  /* --------- Canonical mesh recipes --------- */
+  --mesh-aurora:
+    radial-gradient(circle at 38% 55%, var(--mesh-magenta) 0%, transparent 38%),
+    radial-gradient(circle at 60% 35%, var(--mesh-cyan) 0%, transparent 50%),
+    radial-gradient(circle at 70% 70%, var(--mesh-violet) 0%, transparent 55%),
+    radial-gradient(circle at 25% 30%, var(--mesh-pink) 0%, transparent 45%);
+
+  --mesh-dawn:
+    radial-gradient(circle at 30% 40%, var(--mesh-peach) 0%, transparent 55%),
+    radial-gradient(circle at 70% 60%, var(--mesh-pink) 0%, transparent 55%),
+    radial-gradient(circle at 55% 40%, var(--mesh-violet) 0%, transparent 50%);
+
+  --mesh-meadow:
+    radial-gradient(circle at 30% 40%, var(--mesh-mint) 0%, transparent 55%),
+    radial-gradient(circle at 70% 40%, var(--mesh-cyan) 0%, transparent 55%),
+    radial-gradient(circle at 50% 75%, var(--mesh-violet) 0%, transparent 50%);
+
+  /* --------- Spacing (4px grid) --------- */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 32px;
+  --s-8: 40px;
+  --s-9: 56px;
+  --s-10: 80px;
+
+  /* --------- Radii --------- */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-2xl: 40px;
+  --r-full: 9999px;
+
+  /* --------- Elevation --------- */
+  --shadow-1: 0 1px 2px oklch(30% 0.05 290 / 0.04);
+  --shadow-2: 0 8px 24px -8px oklch(30% 0.05 290 / 0.10),
+              0 1px 2px oklch(30% 0.05 290 / 0.04);
+  --shadow-3: 0 24px 60px -20px oklch(30% 0.05 290 / 0.18),
+              0 2px 6px oklch(30% 0.05 290 / 0.06);
+  --shadow-inner: inset 0 1px 2px oklch(30% 0.05 290 / 0.05);
+
+  /* --------- Motion --------- */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-sharp: cubic-bezier(0.4, 0, 1, 1);
+  --dur-tap: 180ms;
+  --dur-hover: 280ms;
+  --dur-screen: 420ms;
+
+  /* --------- Type families --------- */
+  --font-serif: 'Instrument Serif', 'PP Editorial New', 'Canela', Georgia, serif;
+  --font-sans:  'Inter Tight', 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono:  'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* --------- Semantic type tokens --------- */
+  --h1-size: 56px;   --h1-lh: 1.05;
+  --h2-size: 40px;   --h2-lh: 1.1;
+  --h3-size: 28px;   --h3-lh: 1.15;
+  --title-size: 20px;--title-lh: 1.3;
+  --body-size: 16px; --body-lh: 1.5;
+  --small-size: 14px;--small-lh: 1.45;
+  --caption-size: 12px; --caption-lh: 1.4;
+}
+
+/* --------- Semantic element defaults --------- */
+html, body {
+  background: var(--surface);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: var(--body-size);
+  line-height: var(--body-lh);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1, .h1 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--h1-size);
+  line-height: var(--h1-lh);
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  margin: 0;
+}
+h2, .h2 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--h2-size);
+  line-height: var(--h2-lh);
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  margin: 0;
+}
+h3, .h3 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: var(--h3-size);
+  line-height: var(--h3-lh);
+  color: var(--ink);
+  margin: 0;
+}
+.title {
+  font-family: var(--font-sans);
+  font-size: var(--title-size);
+  line-height: var(--title-lh);
+  font-weight: 500;
+}
+p, .body {
+  font-family: var(--font-sans);
+  font-size: var(--body-size);
+  line-height: var(--body-lh);
+  color: var(--ink-2);
+  margin: 0;
+}
+.small { font-size: var(--small-size); line-height: var(--small-lh); color: var(--ink-2); }
+.caption {
+  font-size: var(--caption-size);
+  line-height: var(--caption-lh);
+  letter-spacing: 0.02em;
+  color: var(--ink-3);
+}
+.mono { font-family: var(--font-mono); }
+.serif { font-family: var(--font-serif); }
+.serif-italic { font-family: var(--font-serif); font-style: italic; }
+.accent { color: var(--accent); }
+
+/* --------- Mesh utilities --------- */
+.mesh-aurora, .mesh-dawn, .mesh-meadow {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+.mesh-aurora::before,
+.mesh-dawn::before,
+.mesh-meadow::before {
+  content: '';
+  position: absolute; inset: -20%;
+  filter: blur(50px) saturate(1.15);
+  z-index: -1;
+  animation: mesh-drift 20s var(--ease-out-soft) infinite alternate;
+}
+.mesh-aurora::before { background: var(--mesh-aurora); }
+.mesh-dawn::before   { background: var(--mesh-dawn); }
+.mesh-meadow::before { background: var(--mesh-meadow); }
+
+@keyframes mesh-drift {
+  0%   { transform: translate3d(-2%, -1%, 0) scale(1.02); }
+  100% { transform: translate3d(2%, 1%, 0) scale(1.08); }
+}
+
+/* --------- Dotted grid background utility --------- */
+.grid-dots {
+  background-image: radial-gradient(oklch(65% 0.015 285 / 0.18) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* --------- Focus ring --------- */
+:where(button, a, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--r-sm);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mesh-aurora::before,
+  .mesh-dawn::before,
+  .mesh-meadow::before { animation: none; }
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
